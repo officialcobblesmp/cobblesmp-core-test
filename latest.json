@@ -1,0 +1,4 @@
+{
+ "release": "{\"channel\": \"test\", \"version\": \"2.52\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp_core-2.52.jar\", \"sha256\": \"1381c9db2344f8c12946ccd5918217ac43659856416f58e67f5b8467bf964feb\", \"size\": 49305254}",
+ "signature": "J5pesFivDuxjAF6MGl4ARtO298huxIMTsCGsnvyaDBYrznuFB0T7REH7VR47Usxe9k7ZuHTrAVDJwD2Xre86AA=="
+}
