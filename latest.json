@@ -1,4 +1,4 @@
 {
- "release": "{\"channel\": \"test\", \"version\": \"2.59\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp_core-2.59.jar\", \"sha256\": \"9f7db131f8b9d4878b4fe7dc9c57616e991265e77f3646f69f787f73aeb77fd6\", \"size\": 49324449}",
- "signature": "cBhKiqYYY05rUvNrZIJE/NIOB+pQMZXLetsK1TefB4M3EqfaT2LuxSWQOVkBeTks0KijEsRI0sCvC4dEjfUNAA=="
+ "release": "{\"channel\": \"test\", \"version\": \"2.60\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp_core-2.60.jar\", \"sha256\": \"793608e2be29fe0106dac23757375f8417b1e11d04ff1363d615061a5ac1c723\", \"size\": 49389753}",
+ "signature": "M44fTuwVlE2hKNSaFfpDO8f+2B3zDDk5ip72GnLMurK2+y0KGnl6wI2klf2C9AVYimSQg6GFz1tOdAatDlhpBw=="
 }
