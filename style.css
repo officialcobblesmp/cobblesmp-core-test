@@ -55,6 +55,3 @@ footer a{margin-right:18px}
   .fits{grid-template-columns:repeat(3,1fr)}
   nav{gap:18px}.ip{padding-left:14px}button{min-width:84px;padding:16px 14px}
 }
-
-.strip{display:block;max-width:936px;margin:0 auto 56px;padding:0 24px}
-.strip img{display:block;width:100%;height:auto;border-radius:10px;image-rendering:pixelated}
