@@ -1,4 +1,4 @@
 {
- "release": "{\"channel\": \"test\", \"version\": \"3.37\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp-updater-shell-3.37.jar\", \"sha256\": \"31a1372b214de19bd3fe7a9e5929f980a3c577a75e57d2c67b3c580d7ea5c858\", \"size\": 59951069, \"needed\": \"2.95\", \"core\": {\"version\": \"3.37\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp_core-3.37.jar\", \"sha256\": \"733e6ab451db9646823f276977ebcf9b79dc8847ae27c96ea7f5a9c8b2433fd8\", \"size\": 50004842}}",
- "signature": "SKegtCjZEntRvbhBslxcDHAN4UfAId2e7TLeAvTb2QDSDt9SAAXOv/XZG0gOyQLkvImSvgqf5nT52QevNcAvAQ=="
+ "release": "{\"channel\": \"test\", \"version\": \"3.37\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp-updater-shell-3.37.jar\", \"sha256\": \"31a1372b214de19bd3fe7a9e5929f980a3c577a75e57d2c67b3c580d7ea5c858\", \"size\": 59951069, \"needed\": \"2.95\", \"core\": {\"version\": \"3.38\", \"url\": \"https://raw.githubusercontent.com/officialcobblesmp/cobblesmp-core-test/main/cobblesmp_core-3.38.jar\", \"sha256\": \"34365008deffa6c3f04850c2f8fb3126ff41a109da491a548770045b7d3924da\", \"size\": 50004842}}",
+ "signature": "2sgeXpRF7OC7tZXSdL5XNocxVcA5z4cg08d0gUmZyv8KfwHD1hDGjSThkQOHMY7PjG5poI2a/lX8ARt9OAWZBQ=="
 }
